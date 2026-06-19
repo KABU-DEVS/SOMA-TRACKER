@@ -9,6 +9,9 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import androidx.fragment.app.Fragment;
+import androidx.fragment.app.FragmentTransaction;
+
 import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 
@@ -27,6 +30,11 @@ public class MainActivity extends AppCompatActivity {
         });
 
         setupUI();
+        
+        // Load default fragment
+        if (savedInstanceState == null) {
+            loadFragment(new HomeFragment());
+        }
     }
 
     private void setupUI() {
@@ -41,7 +49,10 @@ public class MainActivity extends AppCompatActivity {
         bottomNav.setOnItemSelectedListener(item -> {
             int itemId = item.getItemId();
             if (itemId == R.id.nav_home) {
-                // Already on Home
+                loadFragment(new HomeFragment());
+                return true;
+            } else if (itemId == R.id.nav_timer) {
+                loadFragment(new TimerFragment());
                 return true;
             } else if (itemId == R.id.nav_library) {
                 Toast.makeText(this, "Library clicked", Toast.LENGTH_SHORT).show();
@@ -52,5 +63,11 @@ public class MainActivity extends AppCompatActivity {
             }
             return false;
         });
+    }
+
+    private void loadFragment(Fragment fragment) {
+        FragmentTransaction transaction = getSupportFragmentManager().beginTransaction();
+        transaction.replace(R.id.fragment_container, fragment);
+        transaction.commit();
     }
 }
