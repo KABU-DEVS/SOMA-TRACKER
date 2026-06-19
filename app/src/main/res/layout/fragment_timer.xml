@@ -23,7 +23,8 @@
                 android:id="@+id/subject_picker"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:inputType="none" />
+                android:inputType="none"
+                android:hint="@string/select_subject" />
 
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -66,6 +67,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal"
+            android:baselineAligned="false"
             android:layout_marginBottom="32dp">
 
             <com.google.android.material.textfield.TextInputLayout

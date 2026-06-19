@@ -76,19 +76,21 @@ public class TimerFragment extends Fragment {
 
     private void startTimer() {
         if (countDownTimer == null) {
-            String durationStr = "";
+            String durationStr;
             if (isWorkMode && workDurationInput.getText() != null) {
                 durationStr = workDurationInput.getText().toString();
             } else if (!isWorkMode && breakDurationInput.getText() != null) {
                 durationStr = breakDurationInput.getText().toString();
+            } else {
+                durationStr = "";
             }
-            int durationMin = 25;
+            int durationMin = isWorkMode ? 25 : 5;
             try {
                 if (!durationStr.isEmpty()) {
                     durationMin = Integer.parseInt(durationStr);
                 }
             } catch (NumberFormatException e) {
-                durationMin = isWorkMode ? 25 : 5;
+                // Keep default
             }
             timeLeftInMillis = durationMin * 60000L;
         }
