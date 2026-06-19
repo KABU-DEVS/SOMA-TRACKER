@@ -1,3 +1,19 @@
 <resources>
     <string name="app_name">SOMA-TRACKER</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_stats">Stats</string>
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="total_hours">Total Hours</string>
+    <string name="pages_read">Pages Read</string>
+    <string name="current_goal">Daily Goal</string>
+    <string name="recent_activity">Recent Activity</string>
+    <string name="total_hours_val">12</string>
+    <string name="pages_read_val">342</string>
+    <string name="progress_text">65% completed</string>
+    <string name="sample_activity_1">Read \'Clean Code\' - 45 mins ago</string>
+    <string name="sample_activity_2">Completed Math Quiz - 2 hours ago</string>
+    <string name="add_activity">Add activity</string>
+
+
 </resources>
