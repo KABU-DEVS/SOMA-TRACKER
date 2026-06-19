@@ -70,25 +70,25 @@ public class MainActivity extends AppCompatActivity {
         bottomNav.setOnItemSelectedListener(item -> {
             int itemId = item.getItemId();
             if (itemId == R.id.nav_home) {
-                getSupportActionBar().setTitle(R.string.app_name);
+                if (getSupportActionBar() != null) getSupportActionBar().setTitle(R.string.app_name);
                 showFragmentContainer(true);
                 loadFragment(new HomeFragment());
                 fabAdd.show();
                 return true;
             } else if (itemId == R.id.nav_timer) {
-                getSupportActionBar().setTitle(R.string.nav_timer);
+                if (getSupportActionBar() != null) getSupportActionBar().setTitle(R.string.nav_timer);
                 showFragmentContainer(true);
                 loadFragment(new TimerFragment());
                 fabAdd.hide();
                 return true;
             } else if (itemId == R.id.nav_library) {
-                getSupportActionBar().setTitle(R.string.nav_library);
+                if (getSupportActionBar() != null) getSupportActionBar().setTitle(R.string.nav_library);
                 showFragmentContainer(false);
                 tvPlaceholderTitle.setText(R.string.nav_library);
                 fabAdd.hide();
                 return true;
             } else if (itemId == R.id.nav_stats) {
-                getSupportActionBar().setTitle(R.string.nav_stats);
+                if (getSupportActionBar() != null) getSupportActionBar().setTitle(R.string.nav_stats);
                 showFragmentContainer(false);
                 tvPlaceholderTitle.setText(R.string.nav_stats);
                 fabAdd.hide();

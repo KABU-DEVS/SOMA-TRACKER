@@ -16,7 +16,7 @@ public class HomeFragment extends Fragment {
 
     private int totalHours = 12;
     private int pagesRead = 342;
-    private int dailyGoal = 500;
+    private final int dailyGoal = 500;
 
     private TextView tvTotalHours;
     private TextView tvPagesRead;
