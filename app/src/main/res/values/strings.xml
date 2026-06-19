@@ -10,12 +10,24 @@
     <string name="recent_activity">Recent Activity</string>
     <string name="total_hours_val">12</string>
     <string name="pages_read_val">342</string>
-    <string name="progress_text">65% completed</string>
+    <string name="progress_format">%d%% completed</string>
     <string name="sample_activity_1">Read \'Clean Code\' - 45 mins ago</string>
     <string name="sample_activity_2">Completed Math Quiz - 2 hours ago</string>
     <string name="add_activity">Add activity</string>
     <string name="coming_soon">Coming Soon</string>
     <string name="under_development">This section is under development</string>
-
-
+    <string name="nav_timer">Timer</string>
+    <string name="timer_start">Start</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_stop">Stop</string>
+    <string name="timer_reset">Reset</string>
+    <string name="timer_work_period">Work Period (min)</string>
+    <string name="timer_break_period">Break Period (min)</string>
+    <string name="select_subject">Select Subject</string>
+    <string name="session_saved">Session saved!</string>
+    <string name="work_time">Work Time</string>
+    <string name="break_time">Break Time</string>
+    <string name="default_work_duration">25</string>
+    <string name="default_break_duration">5</string>
+    <string name="default_timer_display">25:00</string>
 </resources>
